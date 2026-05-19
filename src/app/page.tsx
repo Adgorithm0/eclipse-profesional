@@ -116,6 +116,93 @@ export default function Home() {
           *Nota científica: Debido a que el eclipse ocurrirá pocos minutos antes de la puesta de sol, es crucial buscar puntos de observación elevados y con el horizonte oeste completamente despejado de obstáculos (edificios o montañas).
         </p>
       </section>
+      {/* CONTENEDOR DEL MAPA DE TRAYECTORIA */}
+      <section style={{ 
+        maxWidth: '900px', 
+        margin: '6rem auto 0 auto',
+        borderTop: '1px solid #262626',
+        paddingTop: '4rem'
+      }}>
+        <div style={{ display: 'flex', justifyContent: 'between', alignItems: 'center', marginBottom: '2rem' }}>
+          <div>
+            <h2 style={{ fontSize: '2rem', fontWeight: '400', color: '#ffffff', margin: 0, letterSpacing: '-0.01em' }}>
+              Simulador de Visibilidad
+            </h2>
+            <p style={{ color: '#a3a3a3', fontSize: '1.05rem', marginTop: '0.5rem' }}>
+              Explora la proyección de la umbra sobre el territorio.
+            </p>
+          </div>
+        </div>
+
+        {/* CARTA DEL MAPA (PROVISIONAL) */}
+        <div style={{ 
+          width: '100%', 
+          height: '450px', 
+          backgroundColor: '#0a0a0a', 
+          border: '1px solid #262626', 
+          borderRadius: '4px',
+          display: 'flex',
+          flexDirection: 'column',
+          justifyContent: 'center',
+          alignItems: 'center',
+          position: 'relative',
+          overflow: 'hidden'
+        }}>
+          {/* Efecto de rejilla de fondo estilo radar científico */}
+          <div style={{
+            position: 'absolute',
+            inset: 0,
+            backgroundImage: 'linear-gradient(to right, #171717 1px, transparent 1px), linear-gradient(to bottom, #171717 1px, transparent 1px)',
+            backgroundSize: '40px 40px',
+            opacity: 0.5
+          }}></div>
+
+          {/* Elementos visuales flotantes simulando el gráfico */}
+          <div style={{ 
+            position: 'relative', 
+            zIndex: 1, 
+            textAlign: 'center',
+            padding: '2rem'
+          }}>
+            <div style={{ 
+              width: '80px', 
+              height: '80px', 
+              borderRadius: '50%', 
+              border: '2px dashed #f59e0b', 
+              margin: '0 auto 1.5rem auto',
+              display: 'flex',
+              justifyContent: 'center',
+              alignItems: 'center',
+              backgroundColor: '#050505'
+            }}>
+              <div style={{ width: '40px', height: '40px', borderRadius: '50%', backgroundColor: '#ffffff' }}></div>
+            </div>
+            
+            <p style={{ 
+              fontFamily: 'sans-serif', 
+              fontSize: '0.9rem', 
+              textTransform: 'uppercase', 
+              letterSpacing: '0.1em', 
+              color: '#f59e0b',
+              margin: '0 0 0.5rem 0' 
+            }}>
+              Módulo de Cartografía Astronómica
+            </p>
+            <p style={{ 
+              color: '#737373', 
+              maxWidth: '400px', 
+              margin: '0 auto',
+              fontSize: '0.95rem' 
+            }}>
+              En el siguiente paso integraremos las capas geográficas interactivas basadas en coordenadas reales para calcular el porcentaje de ocultación exacto en tu ubicación.
+            </p>
+          </div>
+
+          {/* Coordenadas de adorno en las esquinas estilo técnico */}
+          <span style={{ position: 'absolute', top: '15px', left: '15px', fontFamily: 'sans-serif', fontSize: '0.75rem', color: '#404040' }}>LAT: 40.4167° N</span>
+          <span style={{ position: 'absolute', bottom: '15px', right: '15px', fontFamily: 'sans-serif', fontSize: '0.75rem', color: '#404040' }}>LON: 3.7037° W</span>
+        </div>
+      </section>
     </main>
   );
 }
