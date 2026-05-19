@@ -45,6 +45,77 @@ export default function Home() {
           <p style={{ fontSize: '1.05rem', color: '#a3a3a3' }}>El uso de filtros certificados ISO 12312-2 es obligatorio. La observación directa causa daños retinianos irreversibles.</p>
         </div>
       </section>
+      {/* SECCIÓN DE DATOS DE LA TRAYECTORIA */}
+      <section style={{ 
+        maxWidth: '900px', 
+        margin: '6rem auto 0 auto',
+        borderTop: '1px solid #262626',
+        paddingTop: '4rem'
+      }}>
+        <h2 style={{ 
+          fontSize: '2rem', 
+          fontWeight: '400', 
+          color: '#ffffff', 
+          marginBottom: '2rem',
+          letterSpacing: '-0.01em' 
+        }}>
+          Cronología y Cobertura Geográfica
+        </h2>
+        
+        <p style={{ color: '#a3a3a3', fontSize: '1.1rem', marginBottom: '3rem' }}>
+          La banda de totalidad (donde el día se volverá completamente de noche) entrará por el noroeste peninsular a última hora de la tarde, cruzando comunidades como Galicia, Asturias, Cantabria, Castilla y León, el País Vasco, La Rioja, Navarra, Aragón, Cataluña, la Comunidad Valenciana y las Islas Baleares.
+        </p>
+
+        {/* TABLA EDITORIAL DE HORARIOS */}
+        <div style={{ overflowX: 'auto' }}>
+          <table style={{ 
+            width: '100%', 
+            borderCollapse: 'collapse', 
+            fontFamily: 'sans-serif', 
+            fontSize: '0.95rem',
+            textAlign: 'left'
+          }}>
+            <thead>
+              <tr style={{ borderBottom: '2px solid #262626' }}>
+                <th style={{ padding: '1rem 0', color: '#ffffff', fontWeight: '500' }}>Localidad</th>
+                <th style={{ padding: '1rem 0', color: '#ffffff', fontWeight: '500' }}>Inicio Totalidad</th>
+                <th style={{ padding: '1rem 0', color: '#ffffff', fontWeight: '500' }}>Duración Máxima</th>
+                <th style={{ padding: '1rem 0', color: '#ffffff', fontWeight: '500' }}>Altitud del Sol</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr style={{ borderBottom: '1px solid #171717' }}>
+                <td style={{ padding: '1rem 0', color: '#e5e7eb' }}>Gijón</td>
+                <td style={{ padding: '1rem 0', color: '#a3a3a3' }}>20:27 CEST</td>
+                <td style={{ padding: '1rem 0', color: '#f59e0b' }}>1m 46s</td>
+                <td style={{ padding: '1rem 0', color: '#a3a3a3' }}>10.2° (Muy bajo)</td>
+              </tr>
+              <tr style={{ borderBottom: '1px solid #171717' }}>
+                <td style={{ padding: '1rem 0', color: '#e5e7eb' }}>Burgos</td>
+                <td style={{ padding: '1rem 0', color: '#a3a3a3' }}>20:28 CEST</td>
+                <td style={{ padding: '1rem 0', color: '#f59e0b' }}>1m 44s</td>
+                <td style={{ padding: '1rem 0', color: '#a3a3a3' }}>8.7°</td>
+              </tr>
+              <tr style={{ borderBottom: '1px solid #171717' }}>
+                <td style={{ padding: '1rem 0', color: '#e5e7eb' }}>Zaragoza</td>
+                <td style={{ padding: '1rem 0', color: '#a3a3a3' }}>20:29 CEST</td>
+                <td style={{ padding: '1rem 0', color: '#f59e0b' }}>1m 24s</td>
+                <td style={{ padding: '1rem 0', color: '#a3a3a3' }}>6.1°</td>
+              </tr>
+              <tr style={{ borderBottom: '1px solid #171717' }}>
+                <td style={{ padding: '1rem 0', color: '#e5e7eb' }}>Palma de Mallorca</td>
+                <td style={{ padding: '1rem 0', color: '#a3a3a3' }}>20:31 CEST</td>
+                <td style={{ padding: '1rem 0', color: '#f59e0b' }}>1m 36s</td>
+                <td style={{ padding: '1rem 0', color: '#a3a3a3' }}>2.3° (Línea del horizonte)</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <p style={{ color: '#737373', fontSize: '0.85rem', marginTop: '1.5rem', fontFamily: 'sans-serif', fontStyle: 'italic' }}>
+          *Nota científica: Debido a que el eclipse ocurrirá pocos minutos antes de la puesta de sol, es crucial buscar puntos de observación elevados y con el horizonte oeste completamente despejado de obstáculos (edificios o montañas).
+        </p>
+      </section>
     </main>
   );
 }
